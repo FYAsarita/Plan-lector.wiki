@@ -1,0 +1,4 @@
+Nombre:Sara Perez Goez 
+Nombre del libro:Viviendo sobrio.
+Resumen:Que las personas están teniendo nuevos hábitos mentales,de vida saludable para dejar el alcoholismo para recuperarse mas fácil de el alcoholismo,para haci evitar las sustancias químicas como el alcoholismo,drogas,etc,
+Que tenemos que vivir el presente para no vivir sobrio.Que los alcohólicos deben de comer frutas cuando quieran tomarse el primer trago,comer para poder evitar el primer trago,si embargo ahora podemos ver que corto o largo es el alcance nuestro problema de el alcoholismo inevitable se fue volviendo cada vez mas serio.Algunos piensan que la adicción de el alcoholismo no se puede curar en el sentido de que no podemos cambiar nuestra química corporal,que muchas personas niegan la verdad ignoran su condición,no aceptan el tratamiento y se mueren.
